@@ -1,0 +1,6 @@
+Pandas
+Numpy
+TensorFlow
+Keras
+Scikit-learn
+Streamlit
