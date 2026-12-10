@@ -1,18 +1,15 @@
 import pandas as pd
-import numpy as np
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Dense
 import joblib
 
-
 # ---------------------------------------------------------
 # 1. LOAD DATASET
 # ---------------------------------------------------------
 
 data = pd.read_csv("student_data.csv")
-
 print("Dataset loaded successfully!")
 print(data.head())
 
@@ -103,6 +100,5 @@ print("Test Accuracy:", accuracy)
 # ---------------------------------------------------------
 
 model.save("student_pass_fail_model.keras")
-
 print("\nModel saved successfully!")
 print("File: student_pass_fail_model.keras")
